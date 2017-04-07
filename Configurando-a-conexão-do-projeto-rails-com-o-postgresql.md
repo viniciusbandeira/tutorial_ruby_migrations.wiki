@@ -44,7 +44,7 @@ $ sudo -u postgres psql
 ```
 e então use este comando para trocar a senha:
 ```
-\password pguser
+\password tutorial
 ```
 após isso  para criar a coneção e criar o banco de dados use o seguinte comando:
 
